@@ -1,2 +1,24 @@
-# m-memory
-M: a research proposal for replay-validated memory inheritance across AI model generations.
+# M: Inheriting Experience Without Inheriting Its Authority
+
+> Don't inherit trust. Inherit evidence, then demonstrate that you can use it.
+
+M is a research proposal for transferring what an AI agent learned across model upgrades. It asks a harder question than “can the successor retrieve the same note?”: can it make the right decision under a changed context, respect exceptions, and stop relying on a memory once its basis is withdrawn?
+
+- [Research paper (PDF)](M-Memory.pdf) · [Paper source](PAPER.md)
+- [中文导读](README.zh-CN.md)
+- [Deterministic reference demo](demo.py)
+
+The design separates a portable, versioned memory capsule from a successor-bound admission receipt. Capsules link observations, conditional rules, exceptions and source rights; replay evaluates their use on unseen probes. The memory service keeps policy checks outside the model and invalidates dependent artifacts when evidence is withdrawn. Text search and vector search remain useful as candidate discovery; neither is the admission mechanism.
+
+![Evidence, replay, successor admission, and revocation](figure.svg)
+
+## Run the reference demo
+
+Python 3.10+; no dependencies, credentials or network access.
+
+```sh
+python demo.py
+python -m unittest -v test_demo.py
+```
+
+See the [synthetic capsule example](examples/capsule.json) for the proposed interchange fields. The demo is a deterministic executable sketch of the handoff invariants, not an LLM benchmark, security claim, or evidence of a quality lift. The five runnable unit tests exercise these invariants. The paper specifies the experiments that would test the proposal. This is version 0.1, an unreviewed research proposal; no model-evaluation results are claimed.

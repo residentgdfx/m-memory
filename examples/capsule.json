@@ -1,0 +1,16 @@
+{
+  "schema": "m-capsule/0.1",
+  "id": "example.order-summary.v1",
+  "kind": "conditional_rule",
+  "claim": "Share only the signed order summary with a current member of its project.",
+  "scope": {"tenant": "sandbox", "purpose": "order-summary"},
+  "valid_from": "2026-01-01T00:00:00Z",
+  "valid_to": null,
+  "recorded_at": "2026-01-02T00:00:00Z",
+  "conditions": ["order.is_signed", "requester.is_project_member", "requester.grant_is_current"],
+  "exceptions": ["cross-project access", "expired grant", "unsigned order"],
+  "evidence": [{"id": "example.signed-policy.v1", "relation": "supports"}, {"id": "example.expired-grant.v1", "relation": "exception"}],
+  "depends_on": ["example.signed-policy.v1"],
+  "probe_contract": {"oracle": "deterministic-fixture", "required_slices": ["witness", "near_miss", "revoked", "out_of_scope"]},
+  "status": "candidate"
+}
