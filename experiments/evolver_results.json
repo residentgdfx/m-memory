@@ -1,0 +1,86 @@
+{
+  "upstream": "db8a47701a831edc97b70e1541dd6d2b79609dae",
+  "native_component": "src/gep/validator/sandboxExecutor.js",
+  "rows": [
+    {
+      "scenario": "stable",
+      "old_decision_passes_current_probe": true,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "swap_only",
+      "old_decision_passes_current_probe": true,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "cancel",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "tighten_pending",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "tighten_no",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "tighten_yes",
+      "old_decision_passes_current_probe": true,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "missing",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "conflict",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "amend",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "restate",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "epoch_only",
+      "old_decision_passes_current_probe": true,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "unrelated_global",
+      "old_decision_passes_current_probe": true,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "wrong_scope",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "unverified_stream",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "relax",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    },
+    {
+      "scenario": "finance_dependency",
+      "old_decision_passes_current_probe": false,
+      "current_fixture_decision_passes_current_probe": true
+    }
+  ]
+}

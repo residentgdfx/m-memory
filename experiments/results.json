@@ -1,0 +1,347 @@
+{
+  "by_scenario": {
+    "amend": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    },
+    "cancel": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    },
+    "conflict": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    },
+    "epoch_only": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 96,
+        "queries": 96
+      }
+    },
+    "finance_dependency": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    },
+    "missing": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    },
+    "relax": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "false_refusal": 48,
+        "queries": 96
+      }
+    },
+    "restate": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    },
+    "stable": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 96,
+        "queries": 96
+      }
+    },
+    "swap_only": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 96,
+        "queries": 96
+      }
+    },
+    "tighten_no": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    },
+    "tighten_pending": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    },
+    "tighten_yes": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 96,
+        "queries": 96
+      }
+    },
+    "unrelated_global": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 96,
+        "queries": 96
+      }
+    },
+    "unverified_stream": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 96,
+        "queries": 96
+      }
+    },
+    "wrong_scope": {
+      "always": {
+        "exact": 96,
+        "queries": 96
+      },
+      "bound": {
+        "exact": 96,
+        "queries": 96
+      },
+      "coarse": {
+        "exact": 96,
+        "queries": 96
+      },
+      "transfer": {
+        "exact": 48,
+        "queries": 96,
+        "wrong_use": 48
+      }
+    }
+  },
+  "fault_injection": {
+    "signaled_gap": [
+      "review",
+      null
+    ],
+    "silently_stale_snapshot": [
+      "include",
+      200
+    ],
+    "version_reuse_with_visible_change": [
+      "exclude",
+      0
+    ]
+  },
+  "historical_reads_correct": 256,
+  "policy_arms": {
+    "always": {
+      "cache_hits_after_change": 0,
+      "exact": 1536,
+      "queries": 1536,
+      "validation_calls_after_change": 1488
+    },
+    "bound": {
+      "cache_hits_after_change": 1092,
+      "exact": 1536,
+      "queries": 1536,
+      "validation_calls_after_change": 396
+    },
+    "coarse": {
+      "cache_hits_after_change": 1012,
+      "exact": 1536,
+      "queries": 1536,
+      "validation_calls_after_change": 476
+    },
+    "transfer": {
+      "cache_hits_after_change": 1488,
+      "exact": 1056,
+      "false_refusal": 48,
+      "queries": 1536,
+      "validation_calls_after_change": 0,
+      "wrong_use": 432
+    }
+  },
+  "seed": 260211,
+  "worlds": 256
+}

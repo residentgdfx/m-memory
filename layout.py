@@ -21,7 +21,7 @@ for section in doc.sections:
     f.name, f.size, f.color.rgb = "Liberation Sans", Pt(8), blue
     p = section.footer.paragraphs[0]
     p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    r = p.add_run("RESEARCH PROPOSAL 0.1   /   ")
+    r = p.add_run("RESEARCH PROPOSAL 0.2   /   ")
     r.font.name, r.font.size, r.font.color.rgb = "Liberation Sans", Pt(8), blue
     field = OxmlElement("w:fldSimple")
     field.set(qn("w:instr"), "PAGE")
@@ -34,8 +34,8 @@ def style(name, face, size, color, bold=False):
         return s
 
 s = style("Normal", "Liberation Serif", 11, ink)
-s.paragraph_format.line_spacing = 1.16
-s.paragraph_format.space_after = Pt(6)
+s.paragraph_format.line_spacing = 1.12
+s.paragraph_format.space_after = Pt(5)
 style("Body Text", "Liberation Serif", 11, ink)
 style("First Paragraph", "Liberation Serif", 11, ink)
 style("Title", "Liberation Sans", 27, navy, True)
