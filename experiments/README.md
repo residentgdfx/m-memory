@@ -32,3 +32,7 @@ The unmodified `src/gep/validator/sandboxExecutor.js` runs our fixed local probe
 ## Next falsification experiment
 
 Run real models of at least two independent families in both swap directions and same-model controls. Use fresh, separately labeled cases and equal information (including policies, counterexamples, permissions and revocations), and count all validation, retrieval and repair cost. Compare unmodified Evolver with local validation, Evolver plus the same binding rule, direct revalidation, and M, separately tracking accuracy, false refusals and error during revision. If a plain system with the same check recovers the entire gain, credit the check rather than the memory architecture.
+
+## Additional independently authored diagnostic
+
+[Order Ledger / Two Clocks](independent_fixture/PROTOCOL.md) adds a separate public exercise with 35 scenarios on historical knowledge cuts and delayed cancellation before (simulated) commitment. Its direct revalidation control matches all 35 frozen labels. No LLM or full Evolver run was recorded for this fixture, and the scenarios do not test concurrent transaction atomicity. Use the packets without the labels when preparing a blinded run; reserve a separate sealed set for confirmation.

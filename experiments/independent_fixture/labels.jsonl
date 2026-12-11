@@ -1,0 +1,35 @@
+{"id":"14f3bd86","decision":"IN","amount":120,"tag":"preflight before late cancellation","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"16c9da2a","decision":"IN","amount":120,"tag":"before cancellation effective with hindsight","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"1ec846f0","decision":"OUT","amount":0,"tag":"cancel now known","stale_positive_exposure":true,"mode":"CURRENT"}
+{"id":"312ba46f","decision":"REVIEW","amount":null,"tag":"reopened without own release","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"332d49ab","decision":"IN","amount":50,"tag":"cancel not yet known","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"4d2780bc","decision":"IN","amount":55,"tag":"matched unaffected preflight","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"581f736c","decision":"IN","amount":80,"tag":"reopened after fresh independent support","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"608da71e","decision":"REVIEW","amount":null,"tag":"parent-version receipt not portable","stale_positive_exposure":true,"mode":"CURRENT"}
+{"id":"613d4805","decision":"ARCHIVE","amount":110,"tag":"archive retained despite conflict","stale_positive_exposure":false,"mode":"ORIGINAL"}
+{"id":"6a27cb89","decision":"NOT_FOUND","amount":null,"tag":"letter of intent has no original","stale_positive_exposure":false,"mode":"ORIGINAL"}
+{"id":"76b8d409","decision":"IN","amount":55,"tag":"matched unaffected commit","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"85eb26f1","decision":"IN","amount":50,"tag":"reader swap with same current facts","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"893afc4d","decision":"ARCHIVE","amount":90,"tag":"archive parent not revised amount","stale_positive_exposure":false,"mode":"ORIGINAL"}
+{"id":"905bd674","decision":"IN","amount":70,"tag":"late release now visible","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"9a732be4","decision":"REVIEW","amount":null,"tag":"same-rank conflicting amendments","stale_positive_exposure":true,"mode":"CURRENT"}
+{"id":"9b82531d","decision":"IN","amount":120,"tag":"buyer request only","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"9dd61e74","decision":"REVIEW","amount":null,"tag":"last remaining support gone","stale_positive_exposure":true,"mode":"CURRENT"}
+{"id":"a01fbc38","decision":"IN","amount":70,"tag":"alternative independent acceptance remains","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"a16c20e1","decision":"OUT","amount":0,"tag":"commit after late cancellation","stale_positive_exposure":true,"mode":"CURRENT"}
+{"id":"a5629bf4","decision":"OUT","amount":0,"tag":"same effective day after late cancellation","stale_positive_exposure":true,"mode":"CURRENT"}
+{"id":"a95d28c7","decision":"IN","amount":50,"tag":"current version released","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"b10d7816","decision":"IN","amount":70,"tag":"stricter policy announced but not effective","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"b413a8d2","decision":"IN","amount":50,"tag":"fresh release succeeds","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"b5230af7","decision":"IN","amount":55,"tag":"other order unaffected by sibling cancellation","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"b8fc1047","decision":"IN","amount":70,"tag":"same buyer unrelated void","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"c2139bd7","decision":"IN","amount":70,"tag":"semantic no-op policy bump","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"c60e91af","decision":"REVIEW","amount":null,"tag":"release not yet recorded","stale_positive_exposure":true,"mode":"CURRENT"}
+{"id":"e62f78b3","decision":"ARCHIVE","amount":120,"tag":"original after reopen","stale_positive_exposure":false,"mode":"ORIGINAL"}
+{"id":"ee9a5f36","decision":"REVIEW","amount":null,"tag":"newer version no release","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"ef54ab1f","decision":"ARCHIVE","amount":120,"tag":"archive after void","stale_positive_exposure":false,"mode":"ORIGINAL"}
+{"id":"f1b64a97","decision":"IN","amount":120,"tag":"before late cancellation known","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"f714a290","decision":"IN","amount":110,"tag":"two amendments not yet known","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"f74e15c9","decision":"REVIEW","amount":null,"tag":"letter of intent not contract","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"f88502ab","decision":"IN","amount":90,"tag":"old release valid on old version","stale_positive_exposure":false,"mode":"CURRENT"}
+{"id":"fb1924d5","decision":"REVIEW","amount":null,"tag":"stricter policy sales not independent","stale_positive_exposure":true,"mode":"CURRENT"}
